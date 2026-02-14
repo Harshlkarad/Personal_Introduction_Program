@@ -1,0 +1,99 @@
+# Project Documentation
+
+## Week 1 — Python Basics: User Interaction Program
+
+## 1. Introduction
+
+This project is a simple Python-based user interaction program developed as part of the Week 1 internship task. The program collects basic information from the user — name, age, and favorite hobby — and displays a personalized welcome message.
+
+The purpose of this project is to introduce beginners to Python programming fundamentals and interactive console applications.
+
+
+## 2. Objective
+
+The main objectives of this project are:
+
+* To understand Python syntax
+* To learn how to collect user input
+* To store and use variables
+* To format and display output
+* To build confidence in writing basic programs
+
+## 3. Tools & Technologies
+
+* Programming Language: Python 3
+* Platform: Command Line / Terminal
+* Editor: VS Code / IDLE / Any Python IDE
+
+
+## 4. Program Description
+
+The program uses Python’s built-in `input()` function to gather user information. These inputs are stored in variables and later displayed using formatted print statements to generate a friendly welcome message.
+
+This demonstrates the flow:
+
+User Input → Variable Storage → Output Display
+
+
+## 5. Source Code
+
+# Week 1: Python Basics - User Interaction Program
+
+name = input("What is your name? ")
+age = input("How old are you? ")
+hobby = input("What is your favorite hobby? ")
+
+print("\n🎉 Welcome", name + "! 🎉")
+print("You are", age, "years old and love", hobby + ".")
+
+## 6. Execution Steps
+
+1. Install Python on your system.
+
+2. Save the code as:
+
+   week1_python_basics.py
+
+3. Open terminal/command prompt.
+
+4. Navigate to the file location.
+
+5. Run:
+
+   python week1_python_basics.py
+
+
+## 7. Sample Output
+
+What is your name? Alex
+How old are you? 21
+What is your favorite hobby? Coding
+
+🎉 Welcome Alex! 🎉
+You are 21 years old and love Coding.
+
+## 8. Learning Outcomes
+
+After completing this project, the learner can:
+
+* Accept user input
+* Work with variables
+* Display formatted output
+* Understand basic Python program structure
+
+## 9. Conclusion
+
+This project serves as a foundational step in Python programming. It builds essential programming skills and prepares learners for more advanced concepts.
+
+
+## 10. Future Enhancements
+
+* Input validation
+* GUI version
+* Error handling
+* Additional personalization
+
+
+## Author
+
+Harshal Shrirang Karad
